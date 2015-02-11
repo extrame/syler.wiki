@@ -1,1 +1,3 @@
-Welcome to the syler wiki!
+欢迎来到Syler开源华为Portal协议中间件的使用说明
+
+查看右边的文件目录获得相应帮助
